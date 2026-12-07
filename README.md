@@ -10,8 +10,9 @@ Use the matching upstream tree at commit
 `1f6a1520f84c699a6f748e7b0b0ee72b79c7997b`:
 
 ```sh
-git clone --recurse-submodules https://github.com/xVanTuring/uefi-pipa.git uefi-elish-base
+git clone https://github.com/xVanTuring/uefi-pipa.git uefi-elish-base
 git -C uefi-elish-base checkout --detach 1f6a1520f84c699a6f748e7b0b0ee72b79c7997b
+git -C uefi-elish-base submodule update --init --recursive
 git clone https://github.com/elish-XNU/elish-uefi.git elish-uefi
 mkdir -p uefi-elish-base/Platforms/Xiaomi uefi-elish-base/Resources/Configs
 cp -a elish-uefi/Platforms/Xiaomi/elishPkg uefi-elish-base/Platforms/Xiaomi/

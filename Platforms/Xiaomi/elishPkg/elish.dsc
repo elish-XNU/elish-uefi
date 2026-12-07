@@ -50,10 +50,10 @@
   # SMBIOS
   #
   gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemManufacturer|"Xiaomi"
-  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemModel|"Pad 6"
+  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemModel|"Xiaomi Pad 5 Pro"
   gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemRetailModel|"elish"
-  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemRetailSku|"23043RP34G"
-  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemBoardModel|"M82"
+  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemRetailSku|"elish"
+  gSiliciumPkgTokenSpaceGuid.PcdSmbiosSystemBoardModel|"elish"
 
   #
   # Simple Frame Buffer
